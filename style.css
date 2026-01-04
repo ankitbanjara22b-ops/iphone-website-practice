@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#nav{
+    height: 60px;
+    width: 100%;
+    background-color: rgb(36, 28, 28);
+    display: flex;
+    text-align: center;
+    justify-content: space-evenly;
+    padding: 20px 50px;
+}
+#nav h4{
+    color: rgb(169, 165, 165);
+}
+#center{
+    text-align: center;
+    padding-top: 30px;
+height: 490px;
+width: 100%;
+background-color: rgb(24, 14, 14);
+background-image: url(https://imgs.search.brave.com/PWq7VG5X68bcsJDVgM4oXHhHK0enbEGO8g5DapkV18Q/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/YXBwbGUuY29tL3Yv/aXBob25lLTE3LXBy/by9kL2ltYWdlcy9v/dmVydmlldy93ZWxj/b21lL2hlcm9fX2Jk/bnRib3FpZ25qNl94/bGFyZ2UuanBn);
+background-position: top;
+background-size: cover;
+}
+h2{
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     color: rgb(248, 250, 249);
+     font-weight: 100;
+}
+#center h4{
+    font-size: 28px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     color: white;
+     font-weight: 50px;
+}
+#link{
+padding: 10px;
+    margin: 10px 10px;
+   
+}
+button{
+background-color:transparent;
+color: aliceblue;
+padding: 2px 10px;
+border-radius: 50px;
+}
